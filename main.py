@@ -1,0 +1,1 @@
+print("Fase inicial proyecto")
